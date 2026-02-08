@@ -1,0 +1,164 @@
+:root {
+    --bg: #fff7f2;
+    --text: #3b1f18;
+    --muted: #7a4b3a;
+    --accent: #d67a54;
+    --accent-600: #b85c3a;
+    --glass: rgba(255, 247, 242, 0.9);
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial;
+    margin: 0
+}
+
+a {
+    color: inherit
+}
+
+header {
+    position: sticky;
+    top: 0;
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid rgba(59, 31, 24, 0.06);
+    z-index: 40
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 18px
+}
+
+.brandR {
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 800;
+    background: linear-gradient(135deg, var(--accent), var(--accent-600));
+    cursor: pointer
+}
+
+.nav a {
+    margin-left: 18px;
+    font-weight: 600
+}
+
+.btn-accent {
+    background: var(--accent);
+    color: white
+}
+
+/* Pages */
+.page {
+    display: none;
+    opacity: 0;
+    transform: scale(0.98) translateY(8px);
+    transition: opacity .35s ease, transform .35s cubic-bezier(.2, .9, .3, 1)
+}
+
+.page.active {
+    display: block;
+    opacity: 1;
+    transform: none
+}
+
+/* cards */
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(59, 31, 24, 0.06);
+    border: 1px solid rgba(59, 31, 24, 0.04);
+    transition: transform .25s ease, box-shadow .25s ease
+}
+
+.card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 22px 60px rgba(59, 31, 24, 0.12)
+}
+
+/* pop animations */
+.pop-in {
+    animation: pop .45s cubic-bezier(.2, .9, .3, 1) both
+}
+
+@keyframes pop {
+    0% {
+        transform: scale(.92);
+        opacity: 0
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1
+    }
+}
+
+/* map */
+#map {
+    height: 420px;
+    border-radius: 12px
+}
+
+/* download mock phone */
+.phone-mock {
+    width: 220px;
+    height: 420px;
+    border-radius: 34px;
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 20px 60px rgba(184, 92, 58, 0.12)
+}
+
+/* reviews slider */
+#reviews-track {
+    display: flex;
+    transition: transform .45s cubic-bezier(.2, .9, .3, 1)
+}
+
+.review-slide {
+    min-width: 100%;
+    padding-right: 14px
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 999px;
+    background: #eee;
+    margin-right: 6px;
+    cursor: pointer
+}
+
+.dot.active {
+    background: var(--accent)
+}
+
+/* responsive */
+@media (max-width:900px) {
+    .grid-2 {
+        grid-template-columns: 1fr
+    }
+
+    .container {
+        padding: 14px
+    }
+}
+
+@media (max-width:560px) {
+    .nav {
+        display: none
+    }
+}
