@@ -316,21 +316,24 @@
                     aria-label="Your Message"></textarea>
                 <div style="grid-column:1/3"><button class="px-3 py-2 btn-accent rounded-md">Send</button></div>
             </form>
-        </section>
 
-        <!-- ABOUT (for paper) -->
-        <footer
-            style="margin-top:28px;padding:18px;border-radius:10px;background:linear-gradient(180deg,rgba(216,128,92,0.06),transparent);border:1px solid rgba(59,31,24,0.04)">
-            <div style="max-width:900px;margin:0 auto;text-align:center">
-                <div style="font-weight:800;color:var(--accent-600)">About Roomer</div>
-                <div style="color:var(--muted);margin-top:8px">Roomer is a prototype web platform to help students and
-                    professionals find PG accommodations with nearby essential services. Built as a front-end prototype
-                    using HTML, TailwindCSS and JavaScript, with Leaflet.js for map integration. The system demonstrates
-                    UI, search & filter interactions, geospatial listing visualization, and mock local-service
-                    ordering—forming a credible foundation for future backend integration (Node.js/Express & MongoDB).
+            <!-- ABOUT (for paper) -->
+            <footer
+                style="margin-top:28px;padding:18px;border-radius:10px;background:linear-gradient(180deg,rgba(216,128,92,0.06),transparent);border:1px solid rgba(59,31,24,0.04)">
+                <div style="max-width:900px;margin:0 auto;text-align:center">
+                    <div style="font-weight:800;color:var(--accent-600)">About Roomer</div>
+                    <div style="color:var(--muted);margin-top:8px">
+                        Roomer is a prototype platform built to simplify the search for PG accommodations for students
+                        and professionals. Designed from our own relocation experiences, it helps users discover housing
+                        along with nearby essential services through an intuitive interface and interactive map-based
+                        listings.<br><br>
+                        Built using <strong>HTML, Tailwind CSS, JavaScript, and Leaflet.js</strong>, the platform
+                        showcases search, filtering, and geospatial visualization features, serving as a foundation for
+                        future backend integration with <strong>Node.js/Express and MongoDB</strong>.
+                    </div>
                 </div>
-            </div>
-        </footer>
+            </footer>
+        </section>
     </main>
 
     <!-- details modal -->
@@ -366,8 +369,10 @@
             <div style="margin-top:10px"><input placeholder="Email" class="w-full p-2 rounded-md border"
                     aria-label="Email" /><input placeholder="Password" type="password"
                     class="w-full p-2 rounded-md border mt-2" aria-label="Password" />
-                <div style="margin-top:10px;display:flex;gap:8px"><button class="btn-accent px-3 py-2 rounded-md">Sign
-                        in</button><button class="px-3 py-2 border rounded-md">Sign up</button></div>
+                <div style="margin-top:10px;display:flex;gap:8px"><button class="btn-accent px-3 py-2 rounded-md"
+                        onclick="alert('Signed in (mock)'); Roomer.closeLogin()">Sign
+                        in</button><button class="px-3 py-2 border rounded-md"
+                        onclick="alert('Signed up (mock)'); Roomer.closeLogin()">Sign up</button></div>
             </div>
         </div>
     </div>

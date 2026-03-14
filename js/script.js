@@ -4,7 +4,7 @@
 
     // --- data ---
     const PGs = [
-        { id: 1, name: 'Sunrise PG', price: 6500, address: 'Laxmi Nagar, Delhi', lat: 28.6488, lng: 77.2511, img: 'https://images.unsplash.com/photo-1560185127-6a6e4a6f0a5f?q=80&w=1200&auto=format&fit=crop', nearby: ['supermarket'], rating: 4.6, about: 'Clean rooms, reliable meals and Wi‑Fi.' },
+        { id: 1, name: 'Sunrise PG', price: 6500, address: 'Laxmi Nagar, Delhi', lat: 28.6488, lng: 77.2511, img: 'images/sunrise.jpg', nearby: ['supermarket'], rating: 4.6, about: 'Clean rooms, reliable meals and Wi‑Fi.' },
         { id: 2, name: 'Oakwood Residency', price: 7200, address: 'Sector 62, Noida', lat: 28.5672, lng: 77.3210, img: 'https://images.unsplash.com/photo-1554995207-c18c203602cb?q=80&w=1200&auto=format&fit=crop', nearby: ['hospital', 'supermarket'], rating: 4.4, about: 'Secure property with laundry.' },
         { id: 3, name: 'Comfort Stay', price: 5800, address: 'Near Market, Delhi', lat: 28.6342, lng: 77.2189, img: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200&auto=format&fit=crop', nearby: ['mall', 'college'], rating: 4.7, about: 'Near transport. Meals included.' },
         { id: 4, name: 'City Nest', price: 8000, address: 'Sector 18, Noida', lat: 28.5708, lng: 77.3205, img: 'https://images.unsplash.com/photo-1485841890310-6a055c88698a?q=80&w=1200&auto=format&fit=crop', nearby: ['mall', 'hospital', 'supermarket'], rating: 4.5, about: 'Premium rooms with AC.' },
